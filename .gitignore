@@ -1,0 +1,21 @@
+.env
+.fabric/
+.minecraft_server.pid
+.mixin.out/
+AGENTS.md
+config/
+crash-reports/
+eula.txt
+fabric-server-mc.1.20.1-loader.0.18.4-launcher.1.1.1.jar
+*.log
+libraries/
+logs/
+modernfix/
+mods-disabled/HMI 4.2.5H1 1.20.1 - 1.20.4.jar
+mods.rar
+requirements.txt
+server.properties
+server_manager.py
+showdown/
+tacz/
+tacz_backup/
